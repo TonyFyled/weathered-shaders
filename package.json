@@ -1,0 +1,27 @@
+{
+  "name": "weathered-shaders",
+  "version": "1.0.0",
+  "description": "Rust, peeling paint, wet stone, puddles, grimy glass, ivy, dust and film grade: photorealistic GLSL shaders for three.js",
+  "type": "module",
+  "main": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js",
+    "./shaders/*": "./shaders/*",
+    "./textures/*": "./textures/*",
+    "./package.json": "./package.json"
+  },
+  "files": [ "src", "shaders", "textures" ],
+  "sideEffects": false,
+  "scripts": {
+    "dev": "vite examples --port 5179 --strictPort",
+    "build": "npm run embed && vite build examples",
+    "embed": "node scripts/embed.mjs"
+  },
+  "repository": { "type": "git", "url": "git+https://github.com/TonyFyled/weathered-shaders.git" },
+  "homepage": "https://github.com/TonyFyled/weathered-shaders#readme",
+  "keywords": [ "three", "threejs", "webgl", "glsl", "shader", "rust", "metal", "pbr", "weathering", "procedural" ],
+  "author": "TonyFyled",
+  "license": "MIT",
+  "peerDependencies": { "three": ">=0.188.0" },
+  "devDependencies": { "three": "^0.188.0", "vite": "^6.0.0" }
+}
